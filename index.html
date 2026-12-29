@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download Pixel Pal for Mac, Windows and Android</title>
+<meta name="description" content="Pixel Pal is a small helper who sits on your windows and does what you ask: opens apps, writes mail, keeps your list. Download her for Mac, Windows and Android.">
+<meta name="theme-color" content="#b9d6f6">
+<meta property="og:title" content="Pixel Pal, a little helper who lives on your screen">
+<meta property="og:description" content="Ask out loud. She opens apps, writes your mail and keeps your list. For Mac, Windows and Android.">
+<meta property="og:image" content="https://pixelpal.manlymind.life/share.png">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="preload" href="fonts/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#download">Skip to the download</a>
+<svg hidden>
+  <symbol id="i-apple" viewBox="0 0 24 24"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></symbol>
+  <symbol id="i-windows" viewBox="0 0 24 24"><path d="M1 1h10.5v10.5H1zM12.500 1H23v10.500H12.500zM1 12.500h10.500V23H1zM12.500 12.500H23V23H12.500z"/></symbol>
+  <symbol id="i-android" viewBox="0 0 24 24"><path d="M18.4395 5.5586c-.675 1.1664-1.352 2.3318-2.0274 3.498-.0366-.0155-.0742-.0286-.1113-.043-1.8249-.6957-3.484-.8-4.42-.787-1.8551.0185-3.3544.4643-4.2597.8203-.084-.1494-1.7526-3.021-2.0215-3.4864a1.1451 1.1451 0 0 0-.1406-.1914c-.3312-.364-.9054-.4859-1.379-.203-.475.282-.7136.9361-.3886 1.5019 1.9466 3.3696-.0966-.2158 1.9473 3.3593.0172.031-.4946.2642-1.3926 1.0177C2.8987 12.176.452 14.772 0 18.9902h24c-.119-1.1108-.3686-2.099-.7461-3.0683-.7438-1.9118-1.8435-3.2928-2.7402-4.1836a12.1048 12.1048 0 0 0-2.1309-1.6875c.6594-1.122 1.312-2.2559 1.9649-3.3848.2077-.3615.1886-.7956-.0079-1.1191a1.1001 1.1001 0 0 0-.8515-.5332c-.5225-.0536-.9392.3128-1.0488.5449zm-.0391 8.461c.3944.5926.324 1.3306-.1563 1.6503-.4799.3197-1.188.0985-1.582-.4941-.3944-.5927-.324-1.3307.1563-1.6504.4727-.315 1.1812-.1086 1.582.4941zM7.207 13.5273c.4803.3197.5506 1.0577.1563 1.6504-.394.5926-1.1038.8138-1.584.4941-.48-.3197-.5503-1.0577-.1563-1.6504.4008-.6021 1.1087-.8106 1.584-.4941z"/></symbol>
+  <symbol id="i-iphone" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.500 1h9A2.500 2.500 0 0 1 19 3.500v17a2.500 2.500 0 0 1-2.500 2.500h-9A2.500 2.500 0 0 1 5 20.500v-17A2.500 2.500 0 0 1 7.500 1zM7 5v13.500h10V5zM12 19.900a.9.9 0 1 0 0 1.800.9.9 0 0 0 0-1.800z"/></symbol>
+</svg>
+
+<header class="top wrap">
+  <a class="brand" href="#top"><img src="icon.png" alt="" width="36" height="36">Pixel Pal</a>
+  <nav aria-label="Page">
+    <a href="#ask">What to ask</a>
+    <a href="#install">How to install</a>
+    <a href="#friends">Characters</a>
+    <a href="#control">Safety and privacy</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero wrap" id="download">
+  <div class="pitch">
+    <h1>A little helper who lives on your screen</h1>
+    <p class="lead">Pixel Pal sits on your windows. Ask her out loud, and she opens apps, writes your mail, keeps your list and works through whole tasks.</p>
+    <p>She thinks with Claude, so you need your own API key from Anthropic to talk with her. It costs money by use. She stops at 3 dollars a day unless you change that.</p>
+  </div>
+
+  <div class="desk">
+    <div class="stage" id="her"></div>
+    <p class="bubble" id="bubble" role="status">Pick your device. I’ll move in.</p>
+    <div class="window">
+      <p class="title">Pixel Pal 0.5.1</p>
+      <div class="picker" role="group" aria-label="Your device">
+        <button type="button" data-pick="mac"><svg aria-hidden="true"><use href="#i-apple"/></svg>Mac</button>
+        <button type="button" data-pick="windows"><svg aria-hidden="true"><use href="#i-windows"/></svg>Windows</button>
+        <button type="button" data-pick="android"><svg aria-hidden="true"><use href="#i-android"/></svg>Android</button>
+        <button type="button" data-pick="iphone"><svg aria-hidden="true"><use href="#i-iphone"/></svg>iPhone</button>
+      </div>
+
+      <div class="panel" data-for="mac">
+        <h2>Pixel Pal for Mac</h2>
+        <div class="gets">
+          <a class="btn" href="https://github.com/bhavay0011-dev/pixel-pal/releases/download/v0.5.1/Pixel-Pal-0.5.1-mac-apple-chip.dmg" download data-get data-chip="arm">Download for Apple chip</a>
+          <a class="btn quiet" href="https://github.com/bhavay0011-dev/pixel-pal/releases/download/v0.5.1/Pixel-Pal-0.5.1-mac-intel.dmg" download data-get data-chip="x86">Download for Intel</a>
+        </div>
+        <p class="facts">macOS 13 or later. 254 MB for Apple chip, 278 MB for Intel.</p>
+        <p class="facts">Which one? Open the Apple menu, then About This Mac. If the chip is called M1 or higher, take Apple chip.</p>
+      </div>
+
+      <div class="panel" data-for="windows">
+        <h2>Pixel Pal for Windows</h2>
+        <div class="gets"><a class="btn" href="https://github.com/bhavay0011-dev/pixel-pal/releases/download/v0.5.1/Pixel-Pal-0.5.1-windows.exe" download data-get>Download for Windows</a></div>
+        <p class="facts">Windows 11, or Windows 10 version 22H2. 276 MB. No administrator needed.</p>
+        <p class="early"><b>Early version.</b> She has passed her tests but has not lived on a real PC yet. Expect a rough edge or two.</p>
+      </div>
+
+      <div class="panel" data-for="android">
+        <h2>Pixel Pal for Android</h2>
+        <div class="gets"><a class="btn" href="https://github.com/bhavay0011-dev/pixel-pal/releases/download/v0.5.1/Pixel-Pal-0.5.0-android.apk" download data-get>Download for Android</a></div>
+        <p class="facts">Android 11 or later, phone or tablet. 27 MB. Open this page on the phone to download it there.</p>
+        <p class="facts">On the phone she thinks through your Mac or PC, or with an Anthropic API key, which costs money by use. With neither she still opens apps and sets timers.</p>
+        <p class="early"><b>Early version.</b> She has passed her tests but has not lived on a real phone yet. Expect a rough edge or two.</p>
+      </div>
+
+      <div class="panel" data-for="iphone">
+        <h2>Pixel Pal with an iPhone</h2>
+        <p>There is no iPhone app. Put her on your Mac or PC, and write to her from your iPhone in Telegram. She does it on the computer and writes back.</p>
+        <div class="gets">
+          <button type="button" class="btn" data-pick="mac">Mac download</button>
+          <button type="button" class="btn quiet" data-pick="windows">Windows download</button>
+        </div>
+        <p class="facts">The computer has to be on, awake and online.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ask" id="ask">
+  <div class="wrap">
+    <h2>Things you can ask her</h2>
+    <dl class="asks">
+      <div><dt>Open Notes.</dt><dd>It opens at once, and so does a whole row: “Open Notes, mute the sound and set a timer for ten minutes.”</dd></div>
+      <div><dt>What did I miss?</dt><dd>The most important things first, in two or three sentences.</dd></div>
+      <div><dt>Mail Priya that I’m late.</dt><dd>She tells you what goes to whom. A Mac waits a few seconds for your stop, then sends. A PC asks for your yes.</dd></div>
+      <div><dt>Add buy milk to my list.</dt><dd>It lands on the list you already use, or in a note.</dd></div>
+      <div><dt>Rename the screenshots on my desktop by date.</dt><dd>She works through it herself. Move the mouse and she lets go of it.</dd></div>
+      <div><dt lang="hi-Latn">Chrome kholo.</dt><dd>Mix Hindi into your English once you have switched on another language in her settings.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="install wrap" id="install">
+  <div class="install-head">
+    <h2>How to install her</h2>
+    <p>Your device will warn you about her. She does not come from an app store and has no paid certificate from Apple or Microsoft. These are the warnings and what to press.</p>
+    <div class="picker" role="group" aria-label="Install steps for">
+      <button type="button" data-pick="mac"><svg aria-hidden="true"><use href="#i-apple"/></svg>Mac</button>
+      <button type="button" data-pick="windows"><svg aria-hidden="true"><use href="#i-windows"/></svg>Windows</button>
+      <button type="button" data-pick="android"><svg aria-hidden="true"><use href="#i-android"/></svg>Android</button>
+      <button type="button" data-pick="iphone"><svg aria-hidden="true"><use href="#i-iphone"/></svg>iPhone</button>
+    </div>
+  </div>
+
+  <div class="steps" data-for="mac">
+    <h3>On a Mac</h3>
+    <ol>
+      <li><b>Drag her into Applications.</b> Open the downloaded file. A window shows Pixel Pal and the Applications folder.</li>
+      <li><b>Open her once.</b> macOS says “Pixel Pal” Not Opened. Press the grey Done button. The blue one throws her away; if that happens, drag her into Applications again.</li>
+      <li><b>Let her in.</b> Open System Settings, Privacy &amp; Security. Scroll down to Pixel Pal, press Open Anyway and confirm.</li>
+      <li><b>Follow her setup.</b> She has no Dock icon. Look on top of your windows, and for the small dot in the menu bar.</li>
+    </ol>
+  </div>
+
+  <div class="steps" data-for="windows">
+    <h3>On a Windows PC</h3>
+    <ol>
+      <li><b>Look at Smart App Control.</b> On Windows 11 open Windows Security, App &amp; browser control. If Smart App Control is on, Windows refuses her. Leaving it on is a good choice; then she cannot run on this PC.</li>
+      <li><b>Keep the file.</b> If the browser says it is not commonly downloaded, open the three dots beside it and choose Keep.</li>
+      <li><b>Run it.</b> On the blue window Windows protected your PC, press More info, then Run anyway.</li>
+      <li><b>Follow her setup.</b> She opens by herself. Her icon is beside the clock, perhaps behind the small arrow.</li>
+    </ol>
+  </div>
+
+  <div class="steps" data-for="android">
+    <h3>On an Android phone</h3>
+    <ol>
+      <li><b>Keep the file.</b> The browser says that it might be harmful. It says so about every app file.</li>
+      <li><b>Allow this one source.</b> Tap the file, then Settings, and allow your browser to install apps. Take that back afterwards.</li>
+      <li><b>Let Play Protect scan her.</b> If it says Blocked with no way on, stop there. Do not switch Play Protect off.</li>
+      <li><b>Allow restricted settings.</b> If a switch in her setup is grey, hold her icon, open App info, tap the three dots and choose Allow restricted settings.</li>
+    </ol>
+    <p>For updates, download the new file here and open it. Your settings stay. Stay with one way: a phone that got her from this page takes updates only from this page, and one that got her by cable only from that computer.</p>
+  </div>
+
+  <div class="steps" data-for="iphone">
+    <h3>With an iPhone</h3>
+    <ol>
+      <li><b>Install her on your Mac or PC.</b> Choose Mac or Windows above for the steps.</li>
+      <li><b>Get Telegram on the iPhone.</b> It is a free chat app in the App Store.</li>
+      <li><b>Link the two.</b> On the computer open her Settings, From your phone, and press Set it up. It takes about five minutes.</li>
+      <li><b>Write to her.</b> Try “What did I miss?” from the bus.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="friends" id="friends">
+  <div class="wrap">
+    <h2>Seven characters, one helper</h2>
+    <p>On a Mac you choose who sits on your windows. The looks and the voice change; what she can do stays the same. Windows and Android have Darling for now. Tap one to try it at the top of this page.</p>
+    <ul class="cast" id="cast">
+      <li><button type="button" data-who="darling"><span class="stage"></span>Darling</button></li>
+      <li><button type="button" data-who="cat"><span class="stage"></span>Muffler</button></li>
+      <li><button type="button" data-who="smith"><span class="stage"></span>Rumbold</button></li>
+      <li><button type="button" data-who="duke"><span class="stage"></span>Duke Vellum</button></li>
+      <li><button type="button" data-who="bell"><span class="stage"></span>Tinsley</button></li>
+      <li><button type="button" data-who="kite"><span class="stage"></span>Patang</button></li>
+      <li><button type="button" data-who="granny"><span class="stage"></span>Granny Fuse</button></li>
+    </ul>
+  </div>
+</section>
+
+<section class="control" id="control">
+  <div class="wrap">
+    <h2>You have the last word</h2>
+    <div class="says">
+      <div>
+        <h3>She always asks before she</h3>
+        <ul>
+          <li>pays or orders anything</li>
+          <li>types into a password field</li>
+          <li>deletes something for good</li>
+          <li>writes to somebody new on her own idea</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Stop her at any moment</h3>
+        <p class="keys"><span>Mac</span><kbd>Control</kbd><kbd>Option</kbd><kbd>Escape</kbd></p>
+        <p class="keys"><span>Windows</span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Escape</kbd></p>
+        <p class="keys"><span>Android</span>Stop, in her notification</p>
+      </div>
+      <div>
+        <h3>What leaves your device</h3>
+        <p>Your voice stays on it. Your words, and a picture of the window in front, go to Anthropic so that Claude can answer. Pause watching and the pictures stop.</p>
+        <p>She does not look at password managers, sign-in pages or private windows. Private windows in Safari are the exception: she cannot recognise them, so pause her there.</p>
+      </div>
+    </div>
+    <a class="btn" href="#download">Download Pixel Pal</a>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <p>Pixel Pal 0.5.1. An independent app, not made by Anthropic, Apple, Google or Microsoft.</p>
+  <p><a href="https://github.com/bhavay0011-dev/pixel-pal/releases/download/v0.5.1/SHA256SUMS.txt">Checksums of the files</a></p>
+</footer>
+<script src="her.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
